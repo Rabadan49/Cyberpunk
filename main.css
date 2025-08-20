@@ -1,0 +1,517 @@
+@font-face {
+    font-family: "Archangelsk";  
+    src: url(font/archangelsk1.ttf) format("truetype"); 
+    font-style: normal; 
+    font-weight: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Archangelsk;
+
+}
+
+.wrapper{
+    min-height: 100%;
+    width: 100%;
+}
+
+.conteiner-1 {
+    background-position: 50%, 50%;
+    background-image: url(img/conteiner-1/background-img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 676px;
+}
+
+.header {
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.header .logo {
+    margin-top: 5px;
+}
+
+.navigation {
+    display: flex;
+    margin-top: 25px;
+    column-gap: 20px;
+}
+
+.navigation img {
+    width: 25px;
+    height: 25px;
+}
+
+:root {
+    --main-background-color: #000000;
+    --background-color: #f8f200;
+}
+
+
+.find-out-more {
+    color: var(--background-color);
+    border: 1px solid var(--main-background-color);
+    background-color: var(--main-background-color);
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
+
+
+
+.conteiner-2 h1 {
+    font-size: 62px;
+    line-height: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.conteiner-2 p {
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    line-height: 34px;
+    text-align: justify;
+}
+
+.conteiner-2_img {
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+}
+
+.conteiner-2_1img {
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+    justify-content: space-between;
+}
+
+.conteiner-2_2img img{
+    width: 750px;
+}
+
+.conteiner-2_info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+@media (max-width:1220px) {
+    .conteiner-2_img {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .conteiner-2_1img :first-child{
+        margin-bottom: 10px;
+    }
+
+    .conteiner-2_1img {
+        flex-direction: column;
+        justify-content: center;
+        margin-right: 0px;
+        width: 400px;
+    }
+
+    .conteiner-2_2img img {
+        margin-top: 10px;
+        width: 400px;
+    }    
+}
+
+
+
+
+
+
+
+
+.bunch {
+    margin-bottom: -4px;
+}
+
+.bunch img {
+    width: 100%;
+}
+
+
+
+
+
+.conteiner-3 {
+    background-color: var(--main-background-color);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.conteiner-3_text {
+    display: flex;
+    justify-content: center;
+}
+
+.conteiner-3_img img{
+    width: 700px;
+    height: 400px;
+}
+
+.conteiner-3_text p {
+    width: 952px;  
+    font-size: 17px;
+    line-height: 34px;
+    margin: 0 15px ;
+}
+
+.conteiner-3_cap {
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    line-height: 100%;
+    align-items: end;
+    margin-bottom: 30px;
+}
+
+.authorization {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.authorization input {
+    font-size: 18px;
+    line-height: 100%;
+    color: white;
+    background-color: #000000;
+    margin-bottom: 35px;
+    height: 35px;
+    width: 400px;
+}
+
+.common_block { 
+    display: flex;
+    justify-content: center;
+}
+
+.conteiner-3_info { 
+    margin-bottom: 25px;
+}
+
+.screenshot {
+    font-size: 20px;
+    line-height: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 120px;
+    border: 1px dotted #777777;
+}
+
+.send {
+    margin-top: 35px;
+    width: 192px;
+    height: 59px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    line-height: 100%;
+    border: 1px solid var(--background-color);
+    color: #000000;
+    background-color: var(--background-color);
+}
+
+@media (max-width:1350px) {
+    .common_block {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width:720px){
+    .conteiner-3_img img {
+        width: 400px;
+        height: 250px;
+    }
+}  
+
+
+
+
+
+.conteiner-4 {
+    color: var(--main-background-color);
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 50px;
+    padding: 10px 5px ;
+}
+
+.conteiner-4_text h1 {
+    font-size: 62px;
+    line-height: 100%;
+    margin-bottom: 25px;
+}
+
+.conteiner-4_text p {
+    font-size: 18px;
+    line-height: 34px;
+    margin-bottom: 25px;
+}
+
+.conteiner-4_img {
+    display: flex;
+    flex-direction: column;
+    margin-right: 32px;
+}
+
+.conteiner-4_img-1 img{
+    width: 624px;
+    height: 430px;
+}
+.conteiner-4_img-2 img{
+    width: 540px;
+    height: 80px;
+}
+
+.conteiner-4_block {
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.conteiner-4_block-1 {
+    display: flex;
+    align-items: center; 
+}
+
+.conteiner-4_block-2 {
+    display: flex;
+    align-items: center;
+}
+
+.conteiner-4_block-3 {
+    display: flex;
+    align-items: center;
+} 
+
+.conteiner-4_block img {
+    width: 32px;
+    height: 32px;
+    margin-right: 14px;
+}
+
+.more {
+    width: 192px;
+    height: 59px;
+    border: 1px solid var(--main-background-color);
+    background-color: var(--main-background-color);
+    color: var(--background-color); 
+    font-size: 18px;
+    line-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+@media (max-width:1024px) {
+    .conteiner-4 {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .conteiner-4_img {
+        margin-right: 0px;
+    }
+}
+
+@media (max-width:600px){
+    .conteiner-4_img-1 img {
+        width: 400px;
+        height: 250px;
+    }
+    .conteiner-4_img-2 img {
+        width: 400px;
+        height: 50px;
+    }
+}
+
+
+
+
+
+
+
+.conteiner-5 { 
+    background-color: #000000;
+    color: white;
+    display: flex;
+}
+
+.conteiner-5_img img{
+    height: 717px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.conteiner-5_text {
+    font-size: 62px;
+    line-height: 100%;
+    margin-bottom: 15px;
+}
+
+.conteiner-5_info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 30px;
+}
+
+.conteiner-5_block-1 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.conteiner-5_block-2 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.conteiner-5_block-3 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.conteiner-5_block img {
+    margin-right: 10px;
+}
+
+.conteiner-5_block h5 {
+    color: #52BEDC;
+    font-size: 24px;
+    line-height: 100%;
+}
+
+.conteiner-5_game h5 {
+    font-size: 24px;
+    line-height: 100%;
+    color: #52BEDC;
+}
+
+.conteiner-5_game_img {
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+}
+
+.conteiner-5_game_img-1 {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.conteiner-5_game_img-2 {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.conteiner-5_game_img_pc {
+    margin-right: 50px;
+}
+
+.conteiner-5_game_img_stadia {
+    margin-right: 50px;
+}
+
+
+
+
+
+
+.footer {
+    height: 140px;
+}
+
+.footer-1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.footer-1_info {
+    display: flex;
+    flex-direction: row;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.footer-1_info h1 {
+    margin-right: 32px;
+}
+
+.footer-2 {
+    height: 40px;
+    background-color: #000000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    line-height: 100%;
+}
+
+.footer-1_img :first-child {
+    width: 260px;
+}
+
+.footer-1_img :last-child {
+    width: 155px;
+}
+
+@media (max-width:650px) {
+    .conteiner-5 {
+        flex-direction: column
+    }
+
+    .footer-1 {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:800px) {
+    .footer-1_img :first-child {
+        width: 150px;
+    }
+
+    .footer-1_img :last-child {
+        width: 100px;
+    }
+}
